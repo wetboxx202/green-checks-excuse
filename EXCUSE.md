@@ -1,3 +1,3 @@
 # Green Checks, Broken Everything
 
-All checks passed — the tests only assert that the code exists, not that it actually works.
+All checks passed. The tests only assert the code exists; nobody wrote one asserting it works.
